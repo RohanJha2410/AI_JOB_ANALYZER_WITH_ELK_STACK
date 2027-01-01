@@ -13,15 +13,6 @@
 
 </div>
 
----
-
-## Architecture Overview
-
-![AI Job Analyzer — Architecture & ELK LLMOps Flowchart](docs/architecture_flowchart_linkedin.png)
-
-> Editable diagram source: [`docs/architecture_flowchart.html`](docs/architecture_flowchart.html)
-
----
 
 ## Key Features
 
@@ -84,9 +75,6 @@ A candidate is marked **Shortlisted** when `overall_score >= cutoff_score` (defa
 ├── kibana.yaml                   # Kibana 7.17.0 Deployment & NodePort Service (:30601)
 ├── .streamlit/
 │   └── config.toml               # Dark theme & Streamlit client configuration
-├── docs/
-│   ├── architecture_flowchart.html
-│   └── architecture_flowchart_linkedin.png
 ├── logs/                         # Timestamped runtime log files (log_*.log)
 └── src/
     ├── common/
